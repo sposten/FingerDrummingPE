@@ -133,7 +133,7 @@ Open **Settings** (the gear button):
 
 1. **Key labels on pads.** "The hand to use" shows only the key for the hand the lesson wants. That's the right default. Switch to "None" later as a memory test.
 2. **Show which finger to use.** Leave this on. Every lesson assigns fingers ("L index," "R middle"), and following them is half of what this guide is about.
-3. **Latency compensation → Calibrate.** You'll hear clicks at 90 BPM. Listen to the first four, then tap any pad key (or Space) on every click. The trainer ignores the first four clicks, takes the middle value of your taps, and uses it to line up your hits with the sound. Do this once per audio setup (laptop speakers, wired headphones and Bluetooth headphones each need their own).
+3. **Latency compensation → Calibrate.** You'll hear sixteen clicks at 90 BPM. Listen to the first four, then tap any pad key (or Space) on each of the next twelve. The trainer ignores the first four clicks, takes the middle value of your taps, and uses it to line up your hits with the sound. Do this once per audio setup (laptop speakers, wired headphones and Bluetooth headphones each need their own).
 4. **MIDI pad controller.** Click **Connect MIDI** if you have one.
 
 Your progress saves in the browser automatically. **Save & sync** gives you a code that carries your progress to another computer.
@@ -1575,7 +1575,7 @@ flowchart TD
 | Auto speed-up | +5 tempo points after any practice loop at 90% or better |
 | Practice tempo range | 40% to 120% (new lessons start at 80%) |
 | "In the pocket" | Average timing within about 12 ms |
-| Calibration | 12 clicks at 90 BPM, first 4 ignored, median of your taps |
+| Calibration | 16 clicks at 90 BPM (first 4 listen-only, 12 to tap), median of your taps |
 
 ### Counting
 

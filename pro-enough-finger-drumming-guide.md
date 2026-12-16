@@ -341,7 +341,7 @@ Some bad hits aren't mental mistakes at all. They're your hand's wiring. Knowing
 
 #### Your fingers aren't fully independent
 
-Try this: lay your hand flat on a table and lift only your ring finger. Most people find their middle finger and pinky want to come along. That's not a lack of willpower. Several of your fingers share muscles in the forearm: the long muscles that bend the fingers send tendons to more than one finger, and the motor commands that drive them overlap. Researchers call this **finger enslaving**: when you try to move one finger, neighbors move or press a little too.
+Try this: lay your hand flat on a table and lift only your ring finger. Most people find their middle finger and pinky want to come along. That's not a lack of willpower. Several of your fingers share muscles in the forearm: the long muscles that bend and lift the fingers send tendons to more than one finger, connective bands link neighboring tendons on the back of the hand, and the motor commands that drive them overlap. Researchers call this **finger enslaving**: when you try to move one finger, neighbors move or press a little too.
 
 The pattern is well studied:
 

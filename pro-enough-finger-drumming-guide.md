@@ -454,9 +454,9 @@ New movements start out under conscious control: slow, effortful and error-prone
 
 #### Sleep does real work
 
-Studies of finger-tapping sequences (pressing keys in a set order, very similar to playing a pattern on pads) found that people improved overnight after sleep without any extra practice. The brain keeps working on motor skills after you stop. (Later studies suggest part of that overnight gain comes from simply resting and recovering from fatigue, not sleep alone, but either way the lesson for you is the same.) Two practical lessons:
+Early studies of finger-tapping sequences (pressing keys in a set order, very similar to playing a pattern on pads) reported that people improved overnight after sleep without any extra practice. Later reviews and meta-analyses have pushed back on the "magic overnight boost" idea: much of the next-day improvement appears to come from recovering from practice fatigue, with sleep helping stabilize what you learned against forgetting rather than pushing you past your rested peak. Either way, spacing practice across days with real rest in between is one of the strongest findings in motor learning. Two practical lessons:
 
-- **Short daily sessions beat one long weekly session.** You get a "sleep boost" after each one.
+- **Short daily sessions beat one long weekly session.** Each break gives your hands recovery time and your brain a chance to stabilize the pattern.
 - **Don't panic about a bad end-of-session.** Fatigue hides progress. Many players find a pattern that fell apart at night works the next morning.
 
 #### Spacing and variety
@@ -1823,7 +1823,7 @@ flowchart TD
 - **Gabriele Wulf's work on attentional focus** — accessible reviews of why an external focus usually helps motor learning.
 - **Research on the stop-signal task** (Gordon Logan and colleagues) — the "race" model of stopping behind Section 7.
 - **Bruno Repp's reviews of sensorimotor synchronization** — the science of tapping along with a beat, including why we tap early.
-- **Matthew Walker and colleagues on sleep and motor learning** — the finger-tapping studies behind Section 11.
+- **Sleep and motor-sequence consolidation** — Matthew Walker and colleagues' early finger-tapping studies (2002), alongside later follow-ups and meta-analyses (such as Pan & Rickard, 2015, and Nettersheim et al., 2015) showing how fatigue recovery and memory stabilization explain much of the next-day effect in Section 11.
 
 ### Manufacturer resources
 

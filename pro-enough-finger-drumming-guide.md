@@ -895,7 +895,7 @@ Each column is either "hat alone" or "hat plus one other." Saying the columns ("
 
 #### Hands at different speeds
 
-The hardest independence for beginners is one hand going twice as fast as the other, as in **Double Kick** (lesson 14), where the left hand alternates two kick pads in sixteenths while the band plays the snare and hats. Start slower than you think necessary and count in sixteenths out loud ("1 e and a").
+The hardest independence for beginners is one hand going faster than the other, as in **Sixteenth Hats** (lesson 10), where your right hand runs steady sixteenths while your left hand places slower kick and snare hits underneath, or **Boom Bap Groove** (lesson 15), where your left hand slips a sixteenth-note double kick under steady eighth-note hats. (**Double Kick**, lesson 14, prepares that skill by letting your left hand alternate two kick pads in sixteenths while the band holds the snare and hats.) Start slower than you think necessary and count in sixteenths out loud ("1 e and a").
 
 > [!TIP]
 > When a combination keeps breaking, play the "both" columns only (the moments where two parts land together) and skip everything else. Once those land cleanly, fill in the single-part moments. It's like learning a song by its chorus first.

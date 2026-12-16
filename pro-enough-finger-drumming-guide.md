@@ -503,7 +503,7 @@ Your **clean tempo** for a pattern is the fastest tempo at which you can play fo
 The trainer automates the "start slow, speed up" process. With **Auto speed-up** on in Practice:
 
 1. A lesson you haven't passed starts at 80% of full tempo (you can drag the tempo slider anywhere from 40% to 120%).
-2. Each loop you play at **90% accuracy or better** raises the tempo by **5 percentage points** for the next loop.
+2. Each loop you play at **90% accuracy or better** raises the tempo by **5 percentage points** for the next loop, up to 100%.
 3. A loop below 90% doesn't lower the tempo; it just holds it.
 4. When you reach 100%, the trainer tells you you're ready for the test.
 
@@ -1572,7 +1572,7 @@ flowchart TD
 | Accuracy | points ÷ (notes + 0.5 × extras) |
 | Stars | 60% / 80% / 93% on the test |
 | Hero test | 125% tempo, unlocked by 3 stars; 85% for the crown |
-| Auto speed-up | +5 tempo points after any practice loop at 90% or better |
+| Auto speed-up | +5 tempo points after any practice loop at 90% or better, up to 100% |
 | Practice tempo range | 40% to 120% (new lessons start at 80%) |
 | "In the pocket" | Average timing within about 12 ms |
 | Calibration | 12 clicks at 90 BPM, first 4 ignored, median of your taps |
@@ -1631,7 +1631,7 @@ flowchart TD
 - **Alternation:** taking turns between two fingers or hands on a stream of hits.
 - **Anticipation:** preparing a movement before it's due; useful for planned hits, the cause of jump-the-gun hits.
 - **Assignment (finger assignment):** the decision of which finger plays which pad.
-- **Auto speed-up:** the trainer's Practice option that raises the tempo 5 points after each loop at 90% or better.
+- **Auto speed-up:** the trainer's Practice option that raises the tempo 5 points after each loop at 90% or better, up to 100%.
 
 ### B
 

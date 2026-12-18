@@ -528,7 +528,7 @@
 </tr>
 </tbody>
 </table>
-<p>Both tools accept MIDI in a browser that supports Web MIDI (Chrome and Edge do). The trainer reads the bottom-left pad as MIDI note 36 by default, the most common choice, and lets you pick 37 (the usual MPC pad 1) or 48 instead under <strong>Settings → MIDI pad controller</strong>.</p>
+<p>Both tools accept MIDI in a browser that supports Web MIDI (Chrome, Edge and Firefox do; Safari does not natively). The trainer reads the bottom-left pad as MIDI note 36 by default, the most common choice, and lets you pick 37 (the classic MPC pad 1) or 48 instead under <strong>Settings → MIDI pad controller</strong>. In Finger Drums, turn on <strong>Expert mode</strong> to use a MIDI pad controller (mapped to notes 36 to 51).</p>
 <h4 id="the-forgotten-part-audio-output">The forgotten part: audio output</h4>
 <p>Every sound you hear has to travel from the app through your audio hardware. Wired headphones or a computer's built-in speakers add a small, steady delay. <strong>Bluetooth headphones and speakers often add a delay large enough to throw off your timing</strong>, sometimes a tenth of a second or more. If you feel late on every hit, it may not be you. The trainer can measure and compensate for this (Section 3), but for serious timing work, wired headphones are the single cheapest upgrade.</p>
 <div class="callout tip">
@@ -602,12 +602,12 @@
 <ol>
 <li><strong>Key labels on pads.</strong> "The hand to use" shows only the key for the hand the lesson wants. That's the right default. Switch to "None" later as a memory test.</li>
 <li><strong>Show which finger to use.</strong> Leave this on. Every lesson assigns fingers ("L index," "R middle"), and following them is half of what this guide is about.</li>
-<li><strong>Latency compensation → Calibrate.</strong> You'll hear clicks at 90 BPM. Listen to the first four, then tap any pad key (or Space) on every click. The trainer ignores the first four clicks, takes the middle value of your taps, and uses it to line up your hits with the sound. Do this once per audio setup (laptop speakers, wired headphones and Bluetooth headphones each need their own).</li>
+<li><strong>Latency compensation → Calibrate.</strong> You'll hear sixteen clicks at 90 BPM. Listen to the first four, then tap any pad key (or Space) on each of the next twelve. The trainer ignores the first four clicks, takes the middle value of your taps, and uses it to line up your hits with the sound. Do this once per audio setup (laptop speakers, wired headphones and Bluetooth headphones each need their own).</li>
 <li><strong>MIDI pad controller.</strong> Click <strong>Connect MIDI</strong> if you have one.</li>
 </ol>
 <p>Your progress saves in the browser automatically. <strong>Save &amp; sync</strong> gives you a code that carries your progress to another computer.</p>
 <h4 id="finger-drums">Finger Drums</h4>
-<p>Open <a href="https://proenough.com/tools/fingerdrums/">proenough.com/tools/fingerdrums</a>. This is your jam room and your drill builder. It has eighteen kits (Arena Rock, Jazz Club, 808 Electro, Trap, Metal, Reggae Dub, 8-Bit Arcade and more), three demo grooves per kit, a metronome, and a <strong>loop recorder</strong>: a count-in, then layered takes on a 1, 2, 4 or 8-bar loop, with undo for the last layer, optional snap-to-beat, and WAV export. <strong>Keys mode</strong> turns the letter keys into a piano for bass lines and melodies. <strong>Expert mode</strong> adds kit-by-kit lessons, tap tempo, <strong>note repeat</strong> (hold a pad and it rolls in time), accompanying bass and chords, a stage view and saved beats. You can also play it with a gamepad.</p>
+<p>Open <a href="https://proenough.com/tools/fingerdrums/">proenough.com/tools/fingerdrums</a>. This is your jam room and your drill builder. It has eighteen kits (Arena Rock, Jazz Club, 808 Electro, Trap, Metal, Reggae Dub, 8-Bit Arcade and more), three demo grooves per kit, a metronome, and a <strong>loop recorder</strong>: a count-in, then layered takes on a 1, 2, 4 or 8-bar loop, with undo for the last layer, optional snap-to-beat, and WAV export. <strong>Keys mode</strong> turns the letter keys into a piano for bass lines and melodies. <strong>Expert mode</strong> adds kit-by-kit lessons, tap tempo, <strong>note repeat</strong> (hold a pad and it rolls in time), accompanying bass and chords, MIDI pad controller support, a stage view and saved beats. You can also play it with a gamepad.</p>
 <p>The trainer's sounds come from Finger Drums, so a groove you learned in the trainer sounds the same when you jam it in Finger Drums.</p>
 <div class="callout note">
 <p><strong class="label">Note</strong></p>
@@ -792,7 +792,7 @@ Kick    x . . . x . . .
 <h4 id="why-it-matters_7">Why it matters</h4>
 <p>Some bad hits aren't mental mistakes at all. They're your hand's wiring. Knowing which fingers are naturally linked tells you which assignments will fight you and which drills will help.</p>
 <h4 id="your-fingers-arent-fully-independent">Your fingers aren't fully independent</h4>
-<p>Try this: lay your hand flat on a table and lift only your ring finger. Most people find their middle finger and pinky want to come along. That's not a lack of willpower. Several of your fingers share muscles in the forearm: the long muscles that bend the fingers send tendons to more than one finger, and the motor commands that drive them overlap. Researchers call this <strong>finger enslaving</strong>: when you try to move one finger, neighbors move or press a little too.</p>
+<p>Try this: lay your hand flat on a table and lift only your ring finger. Most people find their middle finger and pinky want to come along. That's not a lack of willpower. Several of your fingers share muscles in the forearm: the long muscles that bend and lift the fingers send tendons to more than one finger, connective bands link neighboring tendons on the back of the hand, and the motor commands that drive them overlap. Researchers call this <strong>finger enslaving</strong>: when you try to move one finger, neighbors move or press a little too.</p>
 <p>The pattern is well studied:</p>
 <ul>
 <li><strong>Thumb and index</strong> are the most independent fingers. They have dedicated muscles.</li>
@@ -880,9 +880,9 @@ Kick    x . . . x . . .
 <h4 id="slow-first-then-fast">Slow first, then fast</h4>
 <p>New movements start out under conscious control: slow, effortful and error-prone. With repetition, they become automatic, which frees attention for the music. The path to automatic runs through <strong>correct</strong> repetitions. Fast, sloppy repetitions teach your hands the sloppiness. That's why this guide keeps telling you to slow down: a clean loop at 70% tempo teaches more than a messy loop at 100%.</p>
 <h4 id="sleep-does-real-work">Sleep does real work</h4>
-<p>Studies of finger-tapping sequences (pressing keys in a set order, very similar to playing a pattern on pads) found that people improved overnight after sleep without any extra practice. The brain keeps working on motor skills after you stop. (Later studies suggest part of that overnight gain comes from simply resting and recovering from fatigue, not sleep alone, but either way the lesson for you is the same.) Two practical lessons:</p>
+<p>Early studies of finger-tapping sequences (pressing keys in a set order, very similar to playing a pattern on pads) reported that people improved overnight after sleep without any extra practice. Later reviews and meta-analyses have pushed back on the "magic overnight boost" idea: much of the next-day improvement appears to come from recovering from practice fatigue, with sleep helping stabilize what you learned against forgetting rather than pushing you past your rested peak. Either way, spacing practice across days with real rest in between is one of the strongest findings in motor learning. Two practical lessons:</p>
 <ul>
-<li><strong>Short daily sessions beat one long weekly session.</strong> You get a "sleep boost" after each one.</li>
+<li><strong>Short daily sessions beat one long weekly session.</strong> Each break gives your hands recovery time and your brain a chance to stabilize the pattern.</li>
 <li><strong>Don't panic about a bad end-of-session.</strong> Fatigue hides progress. Many players find a pattern that fell apart at night works the next morning.</li>
 </ul>
 <h4 id="spacing-and-variety">Spacing and variety</h4>
@@ -905,7 +905,7 @@ Kick    x . . . x . . .
 <p>The trainer automates the "start slow, speed up" process. With <strong>Auto speed-up</strong> on in Practice:</p>
 <ol>
 <li>A lesson you haven't passed starts at 80% of full tempo (you can drag the tempo slider anywhere from 40% to 120%).</li>
-<li>Each loop you play at <strong>90% accuracy or better</strong> raises the tempo by <strong>5 percentage points</strong> for the next loop.</li>
+<li>Each loop you play at <strong>90% accuracy or better</strong> raises the tempo by <strong>5 percentage points</strong> for the next loop, up to 100%.</li>
 <li>A loop below 90% doesn't lower the tempo; it just holds it.</li>
 <li>When you reach 100%, the trainer tells you you're ready for the test.</li>
 </ol>
@@ -1206,7 +1206,7 @@ Step 4  x . . . . . . .     (just the 1)
 <li><strong>The fade:</strong> the weaker finger gets quieter or drops out. Practice it alone.</li>
 </ul>
 <h4 id="lead-hand-and-lead-finger">Lead hand and lead finger</h4>
-<p>When a pattern starts, which finger goes first? Pick a rule and stick to it. A common one: <strong>the dominant finger leads on the beat</strong>. In two-finger hat alternation, index on the beat ("1," "2"), middle on the in-betweens ("e," "a"). That way the beat always lands on the strongest finger.</p>
+<p>When a pattern starts, which finger goes first? Pick a rule and stick to it. A common one: <strong>the dominant finger leads on the beat</strong>. In two-finger sixteenth-note hat alternation, index lands on the beats and "ands" ("1," "+," "2," "+"), and middle lands on "e" and "a." That way every beat (and every eighth-note pulse) lands on the strongest finger.</p>
 <div class="callout try">
 <p><strong>Try It Yourself (6 mins):</strong> In Finger Drums, set the metronome to 70 BPM. Play sixteenth notes on the closed hat (four per beat) with only your right index for four bars. Then switch to index and middle alternating for four bars. Which felt calmer? Raise the tempo by 10 BPM and repeat until single-finger sixteenths fall apart. Two-finger sixteenths should hold together well past that point.</p>
 </div>
@@ -1241,7 +1241,7 @@ Kick    x     .    .      .    x     .    .      .
 <li><strong>Ostinato plus.</strong> Pick a short repeating kick and snare pattern (an <strong>ostinato</strong>) and keep it going while the right hand switches between quarter-note hats, eighth-note hats and the ride cymbal every four bars.</li>
 </ul>
 <h4 id="hands-at-different-speeds">Hands at different speeds</h4>
-<p>The hardest independence for beginners is one hand going twice as fast as the other, as in <strong>Double Kick</strong> (lesson 14), where the left hand alternates two kick pads in sixteenths while the band plays the snare and hats. Start slower than you think necessary and count in sixteenths out loud ("1 e and a").</p>
+<p>The hardest independence for beginners is one hand going faster than the other, as in <strong>Sixteenth Hats</strong> (lesson 10), where your right hand runs steady sixteenths while your left hand places slower kick and snare hits underneath, or <strong>Boom Bap Groove</strong> (lesson 15), where your left hand slips a sixteenth-note double kick under steady eighth-note hats. (<strong>Double Kick</strong>, lesson 14, prepares that skill by letting your left hand alternate two kick pads in sixteenths while the band holds the snare and hats.) Start slower than you think necessary and count in sixteenths out loud ("1 e and a").</p>
 <div class="callout tip">
 <p><strong class="label">Tip</strong></p>
 <p>When a combination keeps breaking, play the "both" columns only (the moments where two parts land together) and skip everything else. Once those land cleanly, fill in the single-part moments. It's like learning a song by its chorus first.</p>
@@ -1508,7 +1508,7 @@ Day 6  Finger Drums 2-bar loop recorded. L3 retest 92%.
 <td>5</td>
 <td>Lesson 10, <strong>Sixteenth Hats</strong> (checkpoint)</td>
 <td>Two-finger alternation (§21)</td>
-<td>Index on the beat, middle in between</td>
+<td>Index on beats and "ands," middle on "e" and "a"</td>
 </tr>
 <tr>
 <td>6</td>
@@ -1974,13 +1974,13 @@ Day 8  Finger Drums song exported. Hero test on L7: crown.
 </tr>
 <tr>
 <td>MIDI controller does nothing</td>
-<td>Browser lacks Web MIDI, or MIDI not connected</td>
-<td>Use Chrome or Edge; <strong>Settings → Connect MIDI</strong>; replug the controller</td>
+<td>Browser lacks Web MIDI, MIDI isn't connected, or Expert mode is off in Finger Drums</td>
+<td>Use Chrome, Edge or Firefox; in the trainer click <strong>Settings → Connect MIDI</strong> (in Finger Drums turn on <strong>Expert mode</strong>); replug the controller</td>
 </tr>
 <tr>
 <td>MIDI controller plays the wrong pads</td>
 <td>Bottom-left pad isn't note 36</td>
-<td><strong>Settings → Bottom-left pad note</strong>: try 37 (MPC) or 48</td>
+<td>In the trainer, <strong>Settings → Bottom-left pad note</strong>: try 37 (classic MPC) or 48 (Finger Drums uses notes 36 to 51)</td>
 </tr>
 <tr>
 <td>Ghost notes are as loud as normal hits</td>
@@ -2171,7 +2171,7 @@ Day 8  Finger Drums song exported. Hero test on L7: crown.
 </tr>
 <tr>
 <td>Auto speed-up</td>
-<td>+5 tempo points after any practice loop at 90% or better</td>
+<td>+5 tempo points after any practice loop at 90% or better, up to 100%</td>
 </tr>
 <tr>
 <td>Practice tempo range</td>
@@ -2183,7 +2183,7 @@ Day 8  Finger Drums song exported. Hero test on L7: crown.
 </tr>
 <tr>
 <td>Calibration</td>
-<td>12 clicks at 90 BPM, first 4 ignored, median of your taps</td>
+<td>16 clicks at 90 BPM (first 4 listen-only, 12 to tap), median of your taps</td>
 </tr>
 </tbody>
 </table>
@@ -2324,7 +2324,7 @@ Day 8  Finger Drums song exported. Hero test on L7: crown.
 <li><strong>Alternation:</strong> taking turns between two fingers or hands on a stream of hits.</li>
 <li><strong>Anticipation:</strong> preparing a movement before it's due; useful for planned hits, the cause of jump-the-gun hits.</li>
 <li><strong>Assignment (finger assignment):</strong> the decision of which finger plays which pad.</li>
-<li><strong>Auto speed-up:</strong> the trainer's Practice option that raises the tempo 5 points after each loop at 90% or better.</li>
+<li><strong>Auto speed-up:</strong> the trainer's Practice option that raises the tempo 5 points after each loop at 90% or better, up to 100%.</li>
 </ul>
 <h3 id="b">B</h3>
 <ul>
@@ -2396,14 +2396,14 @@ Day 8  Finger Drums song exported. Hero test on L7: crown.
 <h3 id="i">I</h3>
 <ul>
 <li><strong>Independence:</strong> playing different rhythms with different hands or fingers without one copying the other.</li>
-<li><strong>Internal focus:</strong> attending to the body parts making a movement.</li>
 <li><strong>Interleaved practice:</strong> mixing several skills in one session in a varied order.</li>
+<li><strong>Internal focus:</strong> attending to the body parts making a movement.</li>
 <li><strong>Isolation tap:</strong> a drill tapping one finger while the others stay still.</li>
 </ul>
 <h3 id="k">K</h3>
 <ul>
-<li><strong>Keys mode:</strong> Finger Drums' mode that turns the letter keys into a piano.</li>
 <li><strong>Key chatter:</strong> a worn key registering twice for one press.</li>
+<li><strong>Keys mode:</strong> Finger Drums' mode that turns the letter keys into a piano.</li>
 <li><strong>Kick:</strong> the bass drum; the low "boom."</li>
 </ul>
 <h3 id="l">L</h3>
@@ -2425,8 +2425,8 @@ Day 8  Finger Drums song exported. Hero test on L7: crown.
 <h3 id="n">N</h3>
 <ul>
 <li><strong>Negative mean asynchrony:</strong> the common tendency to tap slightly ahead of a metronome.</li>
-<li><strong>Note repeat:</strong> a feature that rolls a held pad at a set rate.</li>
 <li><strong>N-key rollover:</strong> a keyboard's ability to register any number of keys held at once.</li>
+<li><strong>Note repeat:</strong> a feature that rolls a held pad at a set rate.</li>
 </ul>
 <h3 id="o">O</h3>
 <ul>
@@ -2459,10 +2459,10 @@ Day 8  Finger Drums song exported. Hero test on L7: crown.
 <li><strong>Rollover (key rollover):</strong> how many keys a keyboard can register at once.</li>
 <li><strong>Rudiment:</strong> a basic drumming pattern such as single strokes or flams.</li>
 <li><strong>Rushing:</strong> playing consistently early.</li>
-<li><strong>Save &amp; sync:</strong> the trainer's cloud code for moving your progress between computers.</li>
 </ul>
 <h3 id="s">S</h3>
 <ul>
+<li><strong>Save &amp; sync:</strong> the trainer's cloud code for moving your progress between computers.</li>
 <li><strong>Shuffle:</strong> a groove built on long-short triplet pairs.</li>
 <li><strong>Single stroke:</strong> one hit per hand, alternating.</li>
 <li><strong>Sixteenth note:</strong> four notes per beat.</li>
@@ -2481,8 +2481,8 @@ Day 8  Finger Drums song exported. Hero test on L7: crown.
 <li><strong>Timing meter:</strong> the trainer's display of how early or late each hit was.</li>
 <li><strong>Toms:</strong> pitched drums used mainly in fills.</li>
 <li><strong>Trap:</strong> a hip hop style with booming 808 kicks, half-time snares and fast hat rolls.</li>
-<li><strong>Triplet:</strong> three notes per beat.</li>
 <li><strong>TR-808:</strong> Roland's 1980 drum machine, source of the classic "808" sounds.</li>
+<li><strong>Triplet:</strong> three notes per beat.</li>
 </ul>
 <h3 id="v">V</h3>
 <ul>
@@ -2513,7 +2513,7 @@ Day 8  Finger Drums song exported. Hero test on L7: crown.
 <li><strong>Gabriele Wulf's work on attentional focus</strong> — accessible reviews of why an external focus usually helps motor learning.</li>
 <li><strong>Research on the stop-signal task</strong> (Gordon Logan and colleagues) — the "race" model of stopping behind Section 7.</li>
 <li><strong>Bruno Repp's reviews of sensorimotor synchronization</strong> — the science of tapping along with a beat, including why we tap early.</li>
-<li><strong>Matthew Walker and colleagues on sleep and motor learning</strong> — the finger-tapping studies behind Section 11.</li>
+<li><strong>Sleep and motor-sequence consolidation</strong> — Matthew Walker and colleagues' early finger-tapping studies (2002), alongside later follow-ups and meta-analyses (such as Pan &amp; Rickard, 2015, and Nettersheim et al., 2015) showing how fatigue recovery and memory stabilization explain much of the next-day effect in Section 11.</li>
 </ul>
 <h3 id="manufacturer-resources">Manufacturer resources</h3>
 <ul>

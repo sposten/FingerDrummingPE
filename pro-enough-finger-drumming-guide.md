@@ -78,7 +78,7 @@ A pad controller is a USB box with a grid of rubber pads that sends MIDI notes. 
 | **4×4 layout (at least)** | Matches every lesson in this guide and the trainer. |
 | **Class-compliant USB MIDI** | Works in the browser without special drivers. |
 
-Both tools accept MIDI in a browser that supports Web MIDI (Chrome and Edge do). The trainer reads the bottom-left pad as MIDI note 36 by default, the most common choice, and lets you pick 37 (the usual MPC pad 1) or 48 instead under **Settings → MIDI pad controller**.
+Both tools accept MIDI in a browser that supports Web MIDI (Chrome, Edge and Firefox do; Safari does not natively). The trainer reads the bottom-left pad as MIDI note 36 by default, the most common choice, and lets you pick 37 (the classic MPC pad 1) or 48 instead under **Settings → MIDI pad controller**. In Finger Drums, turn on **Expert mode** to use a MIDI pad controller (mapped to notes 36 to 51).
 
 #### The forgotten part: audio output
 
@@ -140,7 +140,7 @@ Your progress saves in the browser automatically. **Save & sync** gives you a co
 
 #### Finger Drums
 
-Open [proenough.com/tools/fingerdrums](https://proenough.com/tools/fingerdrums/). This is your jam room and your drill builder. It has eighteen kits (Arena Rock, Jazz Club, 808 Electro, Trap, Metal, Reggae Dub, 8-Bit Arcade and more), three demo grooves per kit, a metronome, and a **loop recorder**: a count-in, then layered takes on a 1, 2, 4 or 8-bar loop, with undo for the last layer, optional snap-to-beat, and WAV export. **Keys mode** turns the letter keys into a piano for bass lines and melodies. **Expert mode** adds kit-by-kit lessons, tap tempo, **note repeat** (hold a pad and it rolls in time), accompanying bass and chords, a stage view and saved beats. You can also play it with a gamepad.
+Open [proenough.com/tools/fingerdrums](https://proenough.com/tools/fingerdrums/). This is your jam room and your drill builder. It has eighteen kits (Arena Rock, Jazz Club, 808 Electro, Trap, Metal, Reggae Dub, 8-Bit Arcade and more), three demo grooves per kit, a metronome, and a **loop recorder**: a count-in, then layered takes on a 1, 2, 4 or 8-bar loop, with undo for the last layer, optional snap-to-beat, and WAV export. **Keys mode** turns the letter keys into a piano for bass lines and melodies. **Expert mode** adds kit-by-kit lessons, tap tempo, **note repeat** (hold a pad and it rolls in time), accompanying bass and chords, MIDI pad controller support, a stage view and saved beats. You can also play it with a gamepad.
 
 The trainer's sounds come from Finger Drums, so a groove you learned in the trainer sounds the same when you jam it in Finger Drums.
 
@@ -1517,8 +1517,8 @@ flowchart TD
 | Three or four pads together: one doesn't sound | Keyboard rollover limit or ghosting | Test rollover; use the other key block, the number pad, a different keyboard or a pad controller |
 | A key sometimes plays twice | Key chatter (worn switch) | Test on a keyboard-testing page; use a different key block or keyboard |
 | Some pads do nothing at all in a lesson | That pad isn't unlocked in this chapter yet | Normal: locked pads stay silent in lessons; use **Free play** to jam on all sixteen |
-| MIDI controller does nothing | Browser lacks Web MIDI, or MIDI not connected | Use Chrome or Edge; **Settings → Connect MIDI**; replug the controller |
-| MIDI controller plays the wrong pads | Bottom-left pad isn't note 36 | **Settings → Bottom-left pad note**: try 37 (MPC) or 48 |
+| MIDI controller does nothing | Browser lacks Web MIDI, MIDI isn't connected, or Expert mode is off in Finger Drums | Use Chrome, Edge or Firefox; in the trainer click **Settings → Connect MIDI** (in Finger Drums turn on **Expert mode**); replug the controller |
+| MIDI controller plays the wrong pads | Bottom-left pad isn't note 36 | In the trainer, **Settings → Bottom-left pad note**: try 37 (classic MPC) or 48 (Finger Drums uses notes 36 to 51) |
 | Ghost notes are as loud as normal hits | Keyboard (no velocity) or fixed-velocity mode | Use the soft pad the lesson assigns; turn off fixed velocity on the controller |
 | Resting fingers trigger notes | Pad threshold too low | Raise sensitivity threshold; hover instead of resting |
 | Doubles on the same pad | Finger doesn't lift; sensitive pad | Strike-and-lift (§4); adjust sensitivity (§18) |

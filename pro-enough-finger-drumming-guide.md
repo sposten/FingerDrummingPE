@@ -1703,16 +1703,15 @@ flowchart TD
 ### I
 
 - **Independence:** playing different rhythms with different hands or fingers without one copying the other.
-- **Internal focus:** attending to the body parts making a movement.
 - **Interleaved practice:** mixing several skills in one session in a varied order.
+- **Internal focus:** attending to the body parts making a movement.
 - **Isolation tap:** a drill tapping one finger while the others stay still.
 
 ### K
 
-- **Keys mode:** Finger Drums' mode that turns the letter keys into a piano.
 - **Key chatter:** a worn key registering twice for one press.
+- **Keys mode:** Finger Drums' mode that turns the letter keys into a piano.
 - **Kick:** the bass drum; the low "boom."
-
 
 ### L
 
@@ -1733,8 +1732,8 @@ flowchart TD
 ### N
 
 - **Negative mean asynchrony:** the common tendency to tap slightly ahead of a metronome.
-- **Note repeat:** a feature that rolls a held pad at a set rate.
 - **N-key rollover:** a keyboard's ability to register any number of keys held at once.
+- **Note repeat:** a feature that rolls a held pad at a set rate.
 
 ### O
 
@@ -1767,10 +1766,10 @@ flowchart TD
 - **Rollover (key rollover):** how many keys a keyboard can register at once.
 - **Rudiment:** a basic drumming pattern such as single strokes or flams.
 - **Rushing:** playing consistently early.
-- **Save & sync:** the trainer's cloud code for moving your progress between computers.
 
 ### S
 
+- **Save & sync:** the trainer's cloud code for moving your progress between computers.
 - **Shuffle:** a groove built on long-short triplet pairs.
 - **Single stroke:** one hit per hand, alternating.
 - **Sixteenth note:** four notes per beat.
@@ -1789,14 +1788,13 @@ flowchart TD
 - **Timing meter:** the trainer's display of how early or late each hit was.
 - **Toms:** pitched drums used mainly in fills.
 - **Trap:** a hip hop style with booming 808 kicks, half-time snares and fast hat rolls.
-- **Triplet:** three notes per beat.
 - **TR-808:** Roland's 1980 drum machine, source of the classic "808" sounds.
+- **Triplet:** three notes per beat.
 
 ### V
 
 - **Velocity:** how hard a pad was hit, which sets the note's volume (1 to 127 in MIDI).
 - **Velocity curve:** how a controller maps hit force to velocity.
-
 
 ### W
 

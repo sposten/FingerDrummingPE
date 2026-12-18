@@ -840,7 +840,7 @@ The trainer's **Sixteenth Hats** (lesson 10) assigns the closed hat to "R index 
 
 #### Lead hand and lead finger
 
-When a pattern starts, which finger goes first? Pick a rule and stick to it. A common one: **the dominant finger leads on the beat**. In two-finger hat alternation, index on the beat ("1," "2"), middle on the in-betweens ("e," "a"). That way the beat always lands on the strongest finger.
+When a pattern starts, which finger goes first? Pick a rule and stick to it. A common one: **the dominant finger leads on the beat**. In two-finger sixteenth-note hat alternation, index lands on the beats and "ands" ("1," "+," "2," "+"), and middle lands on "e" and "a." That way every beat (and every eighth-note pulse) lands on the strongest finger.
 
 > **Try It Yourself (6 mins):** In Finger Drums, set the metronome to 70 BPM. Play sixteenth notes on the closed hat (four per beat) with only your right index for four bars. Then switch to index and middle alternating for four bars. Which felt calmer? Raise the tempo by 10 BPM and repeat until single-finger sixteenths fall apart. Two-finger sixteenths should hold together well past that point.
 
@@ -1133,7 +1133,7 @@ You're ready to move on when lesson 5 has at least one star and you can play "bo
 | 2 | Lesson 7, **Your First Rock Beat** | Column method (§22) | "Both, hat, both, hat" out loud |
 | 3 | Lesson 8, **Kick Moves** | Frozen hand (§22) | Only the kick changes |
 | 4 | Lesson 9, **Open Hat Lift** | Hover and park: right middle over the open hat (§14) | Park, don't twitch |
-| 5 | Lesson 10, **Sixteenth Hats** (checkpoint) | Two-finger alternation (§21) | Index on the beat, middle in between |
+| 5 | Lesson 10, **Sixteenth Hats** (checkpoint) | Two-finger alternation (§21) | Index on beats and "ands," middle on "e" and "a" |
 | 6 | Finger Drums session (below) | Zero-extra challenge on lesson 7 (§16) | Review lesson 5 |
 
 #### The new trouble: the assignment change
